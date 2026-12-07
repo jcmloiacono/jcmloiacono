@@ -1,76 +1,50 @@
 <p align="center">
-  <img src="https://hub.mloiacono.it/wp-content/uploads/2026/07/logoJc.webp" alt="Jean Carlo Martinez Lo Iacono Logo" width="200">
+  <img src="https://hub.mloiacono.it/wp-content/uploads/2026/07/logoJc.webp" alt="Jean Carlo Martinez Lo Iacono logo" width="200">
 </p>
 
-# Hello! I'm Jean Carlo Martinez Lo Iacono 👋
+# Jean Carlo Martínez Lo Iacono
 
-I am a **Senior Web Platform Engineer** with a strong track record in developing high-performance, scalable user interfaces for complex **E-commerce** platforms. My approach combines technical excellence with the effective integration of **Data Analytics** solutions (GA4, GTM).
+**Web Platform & E-commerce Engineer** · WordPress, WooCommerce, integrations and automation
 
----
+[English](#english) | [Italiano](#italiano) | [Español](#español)
 
-## 🛠️ My Technical Toolkit
+## English
 
-| Category | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | JavaScript (ES6+), TypeScript, React.js, Vue.js, HTML5, CSS3, SASS/SCSS |
-| **E-commerce & Performance**| Experience with platforms (Shopify Plus/VTEX), Web Vitals Optimization, Lighthouse, Webpack/Vite |
-| **Analytics & Tracking** | Google Tag Manager (GTM), Google Analytics 4 (GA4), Data Layer implementation |
-| **Others** | Git, CI/CD, Testing (Jest, Cypress), Docker, AWS/GCP (basic knowledge) |
+I build and improve web platforms, e-commerce systems and business applications. My work spans frontend development, CMS customization, API integrations, infrastructure, performance and analytics.
 
----
+Recent projects include a multi-role CRM in production with more than 600 users and resellers, WooCommerce stores connected to Danea Easyfatt, and applications for restaurant and office-management workflows. Some client work is maintained in private repositories; selected public work is linked below.
 
-## 📈 On GitHub
+**Tools I work with regularly:** WordPress, WooCommerce, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 and Google Tag Manager. I am also familiar with Shopify.
 
-As a senior engineer, much of my daily work takes place in **private** repositories. Please ensure you have checked the "**Include private contributions**" option in my profile settings to view my actual daily activity in the chart below.
+I have built projects with React and Next.js using documentation and AI assistance. I use AI tools and specialized agents for development, code review, documentation and testing, with MCP integrations for tools such as Supabase and Google Search Console.
 
----
+### Selected public projects
 
-## 📫 How to reach me
+- [Danea Promo Manager](https://github.com/jcmloiacono/danea-promo-manager) — promotion rules for WooCommerce products synchronized from Danea Easyfatt.
+- [Agent Price List](https://github.com/jcmloiacono/Agent-price-list) — B2B sales-agent pricing using WooCommerce and Danea price-list data.
+- [WooCommerce B2B Product Grouping](https://github.com/jcmloiacono/wc-group-product) — custom product grouping, search and cart interfaces.
+- [WP Manual Translator](https://github.com/jcmloiacono/wp-translator) — JSON-based WordPress post export and translation import workflow.
 
-Let's connect! I am open to new opportunities and interesting discussions about web engineering.
+## Italiano
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/jcmloiacono/)
-- 🌐 [Portfolio/Website](https://jcmloiacono.com)
-- 📧 [jcmloiacono@gmail.com](mailto:jcmloiacono@gmail.com)
+Sviluppo e ottimizzo piattaforme web, e-commerce e applicazioni aziendali. Mi occupo di frontend, personalizzazione CMS, integrazioni API, infrastruttura, prestazioni e analisi dei dati.
 
-Thank you for visiting my profile!
+Tra i progetti recenti: un CRM multi-ruolo in produzione con oltre 600 utenti e rivenditori, negozi WooCommerce collegati a Danea Easyfatt e applicazioni per ristoranti e uffici. Parte del lavoro per i clienti si trova in repository privati; alcuni progetti pubblici sono disponibili sopra.
 
----
----
+**Tecnologie che utilizzo regolarmente:** WordPress, WooCommerce, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 e Google Tag Manager. Conosco anche Shopify.
 
-<p align="center">
-  <img src="https://hub.mloiacono.it/wp-content/uploads/2026/07/logoJc.webp" alt="Jean Carlo Martinez Lo Iacono Logo" width="200">
-</p>
+Ho realizzato progetti con React e Next.js con il supporto di documentazione e IA. Utilizzo strumenti IA e agenti specializzati per sviluppo, revisione del codice, documentazione e test, con integrazioni MCP per strumenti come Supabase e Google Search Console.
 
-# ¡Hola! Soy Jean Carlo Martinez Lo Iacono 👋
+## Español
 
-Soy un **Senior Web Platform Engineer** con una sólida trayectoria en el desarrollo de interfaces de usuario de alto rendimiento y escalables para plataformas de **E-commerce** complejas. Mi enfoque combina la excelencia técnica con la integración efectiva de soluciones de **Analítica de datos** (GA4, GTM).
+Desarrollo y optimizo plataformas web, e-commerce y aplicaciones empresariales. Mi trabajo abarca frontend, personalización de CMS, integración de API, infraestructura, rendimiento y analítica.
 
----
+Entre mis proyectos recientes hay un CRM multirol en producción con más de 600 usuarios y revendedores, tiendas WooCommerce conectadas con Danea Easyfatt y aplicaciones para restaurantes y oficinas. Parte del trabajo para clientes se encuentra en repositorios privados; arriba puedes consultar algunos proyectos públicos.
 
-## 🛠️ Mis herramientas técnicas
+**Tecnologías que utilizo regularmente:** WordPress, WooCommerce, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 y Google Tag Manager. También conozco Shopify.
 
-| Categoría | Tecnologías & Herramientas |
-| :--- | :--- |
-| **Frontend** | JavaScript (ES6+), TypeScript, React.js, Vue.js, HTML5, CSS3, SASS/SCSS |
-| **E-commerce & Performance**| Experiencia con plataformas (Shopify Plus/VTEX), Optimización de Web Vitals, Lighthouse, Webpack/Vite |
-| **Analytics & Tracking** | Google Tag Manager (GTM), Google Analytics 4 (GA4), Data Layer implementation |
-| **Otros** | Git, CI/CD, Testing (Jest, Cypress), Docker, AWS/GCP (nociones básicas) |
+He desarrollado proyectos con React y Next.js con apoyo de documentación e IA. Utilizo herramientas de IA y agentes especializados para desarrollo, revisión de código, documentación y pruebas, con integraciones MCP para herramientas como Supabase y Google Search Console.
 
 ---
 
-## 📈 En GitHub
-
-Como ingeniero senior, gran parte de mi trabajo diario se desarrolla en repositorios **privados**. Asegúrate de activar la opción "**Include private contributions**" en la configuración de mi perfil para visualizar mi actividad diaria real en el gráfico de abajo.
-
----
-
-## 📫 Cómo contactarme
-
-¡Conectemos! Estoy abierto a nuevas oportunidades y charlas interesantes sobre ingeniería web.
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/jcmloiacono/)
-- 🌐 [Portfolio/Website](https://jcmloiacono.com)
-- 📧 [jcmloiacono@gmail.com](mailto:jcmloiacono@gmail.com)
-
-¡Gracias por visitar mi perfil!
+🌐 [Portfolio](https://jcmloiacono.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jcmloiacono/) · 📧 [Email](mailto:jcmloiacono@gmail.com)
