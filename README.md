@@ -21,7 +21,7 @@ I have built projects with React and Next.js using documentation and AI assistan
 ### Selected public projects
 
 - [Danea Promo Manager](https://github.com/jcmloiacono/danea-promo-manager) — promotion rules for WooCommerce products synchronized from Danea Easyfatt.
-- [Agent Price List](https://github.com/jcmloiacono/Agent-price-list) — B2B sales-agent pricing using WooCommerce and Danea price-list data.
+- [Trovaprezzi Manager](https://github.com/jcmloiacono/trovaprezzi-manager) — manage WooCommerce product selection for a Trovaprezzi feed.
 - [WooCommerce B2B Product Grouping](https://github.com/jcmloiacono/wc-group-product) — custom product grouping, search and cart interfaces.
 - [WP Manual Translator](https://github.com/jcmloiacono/wp-translator) — JSON-based WordPress post export and translation import workflow.
 
