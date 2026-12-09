@@ -14,6 +14,8 @@ I build and improve web platforms, e-commerce systems and business applications.
 
 Recent projects include a multi-role CRM in production with more than 600 users and resellers, WooCommerce stores connected to Danea Easyfatt, and applications for restaurant and office-management workflows. Some client work is maintained in private repositories; selected public work is linked below.
 
+**Verso Prop Firm CRM (private repository):** I designed and developed a multi-role CRM with Next.js and Supabase, including client and account management, internal chat, and risk management integrations with MT5, cTrader and Match-Trader. At the time these figures were recorded, it served over 600 users and resellers and was associated with more than 1,500 accounts sold.
+
 **Tools I work with regularly:** WordPress, WooCommerce, PrestaShop, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 and Google Tag Manager. I am also familiar with Shopify.
 
 I have built projects with React and Next.js using documentation and AI assistance. I use AI tools and specialized agents for development, code review, documentation and testing, with MCP integrations for tools such as Supabase and Google Search Console.
@@ -31,6 +33,8 @@ Sviluppo e ottimizzo piattaforme web, e-commerce e applicazioni aziendali. Mi oc
 
 Tra i progetti recenti: un CRM multi-ruolo in produzione con oltre 600 utenti e rivenditori, negozi WooCommerce collegati a Danea Easyfatt e applicazioni per ristoranti e uffici. Parte del lavoro per i clienti si trova in repository privati; alcuni progetti pubblici sono disponibili sopra.
 
+**CRM di Verso Prop Firm (repository privato):** ho progettato e sviluppato un CRM multi-ruolo con Next.js e Supabase, con gestione di clienti e conti, chat interna e integrazioni per la gestione del rischio con MT5, cTrader e Match-Trader. Al momento della raccolta dei dati, contava oltre 600 utenti e rivenditori ed era associato a oltre 1.500 conti venduti.
+
 **Tecnologie che utilizzo regolarmente:** WordPress, WooCommerce, PrestaShop, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 e Google Tag Manager. Conosco anche Shopify.
 
 Ho realizzato progetti con React e Next.js con il supporto di documentazione e IA. Utilizzo strumenti IA e agenti specializzati per sviluppo, revisione del codice, documentazione e test, con integrazioni MCP per strumenti come Supabase e Google Search Console.
@@ -40,6 +44,8 @@ Ho realizzato progetti con React e Next.js con il supporto di documentazione e I
 Desarrollo y optimizo plataformas web, e-commerce y aplicaciones empresariales. Mi trabajo abarca frontend, personalización de CMS, integración de API, infraestructura, rendimiento y analítica.
 
 Entre mis proyectos recientes hay un CRM multirol en producción con más de 600 usuarios y revendedores, tiendas WooCommerce conectadas con Danea Easyfatt y aplicaciones para restaurantes y oficinas. Parte del trabajo para clientes se encuentra en repositorios privados; arriba puedes consultar algunos proyectos públicos.
+
+**CRM de Verso Prop Firm (repositorio privado):** diseñé y desarrollé un CRM multirol con Next.js y Supabase, con gestión de clientes y cuentas, chat interno e integraciones de gestión de riesgos con MT5, cTrader y Match-Trader. Al registrar estos datos, contaba con más de 600 usuarios y revendedores y estaba asociado a más de 1.500 cuentas vendidas.
 
 **Tecnologías que utilizo regularmente:** WordPress, WooCommerce, PrestaShop, PHP, JavaScript/TypeScript, Vue, Angular, Python/Flask, Docker, Linux, Nginx, MySQL/PostgreSQL, Supabase, Cloudflare, n8n, GitHub Actions, GitLab CI/CD, GA4 y Google Tag Manager. También conozco Shopify.
 
